@@ -1,0 +1,15 @@
+<!-- src/app/home/home.component.html -->
+
+<div [class.highlighted]="isHighlighted">
+    <!-- Scenario 1: Binding to inner text via interpolation + property -->
+    <h1 [textContent]="appTitle"></h1>
+  
+    <!-- Scenario 2: Binding to image src -->
+    <img [src]="userImageUrl" alt="User Avatar" width="100" />
+  
+    <!-- Scenario 3: Binding to a button's value/label -->
+    <p>Today's date: {{ currentDate | date }}</p>
+  
+    <!-- Scenario 4: Binding disabled state -->
+    <button [disabled]="false" [textContent]="buttonText"></button>
+  </div>
