@@ -1,0 +1,70 @@
+.interaction-card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    margin: 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+  }
+  
+  .message {
+    color: #333;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+  }
+  
+  .btn-click {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 24px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+    display: block;
+    margin-bottom: 20px;
+  }
+  
+  .btn-click:hover {
+    transform: scale(1.05);
+  }
+  
+  .hover-box {
+    background: #f0f0ff;
+    border: 2px dashed #667eea;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    color: #667eea;
+    font-weight: bold;
+    margin-bottom: 20px;
+    transition: background 0.3s;
+    cursor: default;
+  }
+  
+  .hover-box:hover {
+    background: #e0e0ff;
+  }
+  
+  .text-input {
+    width: 100%;
+    padding: 10px 16px;
+    border: 2px solid #667eea;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+    transition: border-color 0.3s;
+  }
+  
+  .text-input:focus {
+    border-color: #764ba2;
+  }
+  
+  .typed-output {
+    color: #555;
+    font-size: 0.95rem;
+  }
